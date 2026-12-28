@@ -159,6 +159,15 @@ const gameList: Game[] = [
     solo: true,
   },
   {
+    slug: "pokerbydorobantu",
+    name: "PokerByDorobantu",
+    description: "Poker de seară, solo: 8 mese cu scor țintă, mâini de poker, talismane de la tarabă și mese cu nărav. Merge fără internet.",
+    url: "/pokerbydorobantu",
+    emoji: "🪙",
+    tag: "1 jucător",
+    solo: true,
+  },
+  {
     slug: "cine-i-acolo",
     name: "Cine-i acolo?!",
     description: "Joc extern, găzduit separat. Are clasament și magazin.",

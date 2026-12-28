@@ -21,6 +21,7 @@ const zones: { path: string; origin: string }[] = [
   { path: "/marchipoly", origin: "https://014web-marchipoly-game.vercel.app" },
   { path: "/macao", origin: "https://015web-macao-game.vercel.app" },
   { path: "/ludo", origin: "https://016web-ludo-game.vercel.app" },
+  { path: "/pokerbydorobantu", origin: "https://017web-poker-by-dorobantu-game.vercel.app" },
 ];
 
 const nextConfig: NextConfig = {
